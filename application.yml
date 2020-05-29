@@ -20,7 +20,7 @@ spring:
 
 db:
   update:
-    timeout: 3600000
+    timeout: 10000
 client:
   secret: SECRET_REMOVED
   id: 7488964
